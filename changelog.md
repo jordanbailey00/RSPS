@@ -1,5 +1,9 @@
 # changelog.md
 
+## 2026-03-10
+
+- Added `history/` as the module history location for non-active RSPS historical documents.
+
 ## 2026-03-09
 
 - Corrected the Jad telegraph source-of-truth doc so it reflects the current completed state rather than the pre-implementation starting point.
