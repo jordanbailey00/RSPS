@@ -1,0 +1,5 @@
+FIGHT_CAVES_DEMO_AUTOLOGIN_ENABLED address=172.25.183.199 port=43594
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=2 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=5061 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=10084 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_SUBMIT username=au***

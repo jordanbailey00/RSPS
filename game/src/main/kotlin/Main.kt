@@ -41,9 +41,14 @@ object Main {
 
     @JvmStatic
     fun main(args: Array<String>) {
+        start(GameProfiles.default)
+    }
+
+    fun start(profile: GameProfile = GameProfiles.default) {
         AuditLog.info("startup")
+        AuditLog.info("profile ${profile.id}")
         val startTime = System.currentTimeMillis()
-        val settings = settings()
+        val settings = settings(profile)
 
         // File server
         val cache = timed("cache") { Cache.load(settings) }
@@ -55,6 +60,7 @@ object Main {
         val configFiles = configFiles()
         try {
             preload(cache, configFiles)
+            profile.afterPreload()
         } catch (ex: Exception) {
             logger.error(ex) { "Error loading files." }
             server.stop()
@@ -84,10 +90,15 @@ object Main {
         }
     }
 
-    private fun settings(): Properties = timed("properties") {
-        val properties = Settings.load()
-        properties.putAll(System.getenv())
-        return@timed properties
+    private fun settings(profile: GameProfile): Properties = timed("properties") {
+        Settings.clear()
+        var properties: Properties? = null
+        for (fileName in profile.propertyFiles) {
+            properties = Settings.load(fileName)
+        }
+        val loaded = properties ?: Settings.load(DEFAULT_PROPERTY_FILE)
+        loaded.putAll(System.getenv())
+        return@timed loaded
     }
 
     private fun preload(cache: Cache, configFiles: ConfigFiles) {

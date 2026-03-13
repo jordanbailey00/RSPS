@@ -102,6 +102,14 @@ tasks {
         }
     }
 
+    register<JavaExec>("runFightCavesDemo") {
+        group = "application"
+        description = "Run the Fight Caves demo RSPS profile."
+        classpath = sourceSets["main"].runtimeClasspath
+        mainClass.set("FightCavesDemoMain")
+        workingDir = rootProject.projectDir
+    }
+
     register("printCacheVersion") {
         doLast {
             println(libs.versions.cacheVersion.get())

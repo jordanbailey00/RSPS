@@ -1,0 +1,17 @@
+FIGHT_CAVES_DEMO_AUTOLOGIN_ENABLED address=172.25.183.199 port=43594
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=2 client_state=0 login_stage=0 modal_state=0
+Error: client.method92:170 Applet_Sub1.run:409 java.lang.Thread.run:750 jaclib.memory.Source java.net.URLClassLoader.findClass:387 java.lang.ClassLoader.loadClass:418 sun.misc.Launcher$AppClassLoader.loadClass:352 java.lang.ClassLoader.loadClass:351 more | java.lang.NoClassDefFoundError: jaclib/memory/Source | [1)0,0,104,104|3)2|4)0|5)2|6)765,503|7)1|8)2|9)2|10)1|11)0|12)1|13)7247|14)0]
+Shutdown start - clean:true
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=5093 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=10173 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=15254 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=20341 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=25421 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=30494 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=35568 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=40647 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=45752 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=50831 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=55959 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=61047 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=66127 client_state=0 login_stage=0 modal_state=0

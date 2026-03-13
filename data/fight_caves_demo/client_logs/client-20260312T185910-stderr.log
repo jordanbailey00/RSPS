@@ -1,0 +1,6 @@
+sun.awt.image.ImageFormatException: Unsupported color conversion request
+	at sun.awt.image.JPEGImageDecoder.readImage(Native Method)
+	at sun.awt.image.JPEGImageDecoder.produceImage(JPEGImageDecoder.java:141)
+	at sun.awt.image.InputStreamImageSource.doFetch(InputStreamImageSource.java:269)
+	at sun.awt.image.ImageFetcher.fetchloop(ImageFetcher.java:205)
+	at sun.awt.image.ImageFetcher.run(ImageFetcher.java:169)

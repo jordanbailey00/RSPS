@@ -1,0 +1,20 @@
+FIGHT_CAVES_DEMO_AUTOLOGIN_ENABLED address=172.25.183.199 port=43594
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=0 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=0 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=5034 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=10048 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=11468 client_state=1 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=12089 client_state=2 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=12690 client_state=3 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_SUBMIT username=fc***
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=12894 client_state=3 login_stage=3 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=15099 client_state=3 login_stage=3 modal_state=0
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=17706 client_state=3 login_stage=2 modal_state=0
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=17907 client_state=3 login_stage=3 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=20114 client_state=3 login_stage=3 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=25130 client_state=3 login_stage=3 modal_state=0
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=27736 client_state=3 login_stage=4 modal_state=0
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=28539 client_state=3 login_stage=11 modal_state=0
+FIGHT_CAVES_DEMO_BOOTSTRAP_STATE elapsed_ms=29145 client_state=10 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_FRAME_REVEAL reason=ready_state_10 elapsed_ms=29145
+FIGHT_CAVES_DEMO_READY elapsed_ms=29145 login_roundtrip_ms=16455

@@ -123,6 +123,9 @@ fun NPC.beginJadTelegraph(style: JadCommittedAttackStyle, onsetTick: Int = GameL
 }
 
 fun NPC.beginJadTelegraphForAttack(attackId: String): Boolean {
+    if (id != "tztok_jad") {
+        return false
+    }
     val style = jadCommittedAttackStyleForAttackId(attackId) ?: return false
     beginJadTelegraph(style)
     return true

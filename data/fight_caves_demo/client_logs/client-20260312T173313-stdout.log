@@ -1,0 +1,13 @@
+FIGHT_CAVES_DEMO_AUTOLOGIN_ENABLED address=172.25.183.199 port=43594
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=1 client_state=0 login_stage=0 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_EARLY_SUBMIT username=au*** client_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=5052 client_state=0 login_stage=1 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=10066 client_state=0 login_stage=1 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=15084 client_state=3 login_stage=3 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=20097 client_state=3 login_stage=3 modal_state=0
+FIGHT_CAVES_DEMO_AUTOLOGIN_WAIT elapsed_ms=25109 client_state=3 login_stage=3 modal_state=0
+Error: Class79.method802:611 Class239_Sub5.method1741:61 Class88.method843:374 client.method114:1779 client.method99:937 Applet_Sub1.method84:145 Applet_Sub1.run:414 java.lang.Thread.run:750 | java.lang.NullPointerException | [1)0,0,104,104|2)0,3221,3219|3)0|4)0|5)2|6)765,503|7)1|8)2|9)2|10)1|11)0|12)1|13)7247|14)3|15)0]
+FIGHT_CAVES_DEMO_AUTOLOGIN_SUBMIT username=au***
+error_game_crash
+Shutdown start - clean:true
+Shutdown complete - clean:true

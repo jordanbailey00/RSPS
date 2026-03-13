@@ -1,5 +1,11 @@
 # RSPSplan.md
 
+## Documentation Status
+
+- Status: superseded for active execution under `pivot_documentation_triage.md`.
+- Current authority: `RSPSspec.md`, `pivot_plan.md`, and `pivot_implementation_plan.md`.
+- Retention reason: kept for historical RSPS module context; do not use as the active workspace execution plan.
+
 ## Scope and Source of Truth
 
 This plan treats `RSPSspec.md` as the source of truth for the `RSPS` module's role in the workspace.

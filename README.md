@@ -81,6 +81,9 @@ Run the following command in the terminal to set up Gradle or close and re-open 
 
 Extract the [cache files](https://mega.nz/folder/ZMN2AQaZ#4rJgfzbVW0_mWsr1oPLh1A) into a new directory called `/cache/` inside of the `/data/` directory.
 
+> [!NOTE]
+> `WorldTest`-based game tests, including the RSPS-backed Fight Caves behavioral suite, require the cache to be available at `RSPS/data/cache/` and will fail fast if `main_file_cache.dat2` is missing. See [Fight Caves demo preflight](./docs/fight_caves_demo_preflight.md).
+
 From here you can navigate in the left panel to `/game/src/main/kotlin/` (Or Ctrl/Cmd + N for class search) where you will find [Main.kt](./game/src/main/kotlin/Main.kt) which you should be able to right-click and run.
 
 You can also run in the command line using the gradle wrapper.
@@ -88,6 +91,69 @@ You can also run in the command line using the gradle wrapper.
 ```bash
 ./gradlew run
 ```
+
+### Fight Caves Demo Bring-up
+
+For the RSPS-backed Fight Caves demo profile, run:
+
+```bash
+./gradlew :game:runFightCavesDemo
+```
+
+Then launch the headed client from native Windows using the runbook at [docs/fight_caves_demo_stock_client_runbook.md](./docs/fight_caves_demo_stock_client_runbook.md).
+
+For repeated headed bring-up after Phase 7A, there is also a repo-owned convenience launcher:
+
+```bash
+./scripts/run_fight_caves_demo_client.sh
+```
+
+That launcher auto-resolves the current WSL IP for this machine and supports zero-touch headed bring-up.
+
+After PR 7B.1 the default repeated-bring-up path is:
+
+- a convenience-built `void-client-fight-caves-demo.jar`
+- launcher-side RSPS cache sync into the Windows client cache
+- launcher-side Windows preferences seeding to avoid the blocking `Auto setup` screen
+- direct convenience-path auto-login without any manual setup/login step
+- visible loading window and moving loading bar during bootstrap without exposing the login screen
+- stable disposable default credentials when no username/password are provided
+
+The stock release jar remains available as a fallback:
+
+```bash
+./scripts/run_fight_caves_demo_client.sh --stock-jar
+```
+
+Zero-touch example:
+
+```bash
+./scripts/run_fight_caves_demo_client.sh --username jordantest01 --password pass123
+```
+
+Default zero-touch example:
+
+```bash
+./scripts/run_fight_caves_demo_client.sh
+```
+
+Current machine-specific note:
+
+- use the WSL IP path, not `127.0.0.1`
+- bring-up is now materially faster than the earlier multi-minute update/setup path, but it is still not yet only a few seconds total end to end on this machine
+- the current measured zero-touch path is about 29 seconds on this machine, with the remaining delay dominated by legacy client bootstrap and post-login world init
+- the current bootstrap breakdown is documented in [docs/fight_caves_demo_bootstrap_debug.md](./docs/fight_caves_demo_bootstrap_debug.md)
+- the current death/recycle continuity follow-up is documented in [docs/fight_caves_demo_session_continuity_validation.md](./docs/fight_caves_demo_session_continuity_validation.md)
+
+Headed demo artifacts and validation outputs are documented at [docs/fight_caves_demo_observability.md](./docs/fight_caves_demo_observability.md).
+
+The first Phase 8 headed backend-control smoke path is documented at [docs/fight_caves_demo_backend_control_smoke.md](./docs/fight_caves_demo_backend_control_smoke.md).
+
+The first live headed backend-control validation result is recorded at [docs/fight_caves_demo_backend_control_validation.md](./docs/fight_caves_demo_backend_control_validation.md).
+
+The first live headed replay validation result is recorded at [docs/fight_caves_demo_headed_replay_validation.md](./docs/fight_caves_demo_headed_replay_validation.md).
+
+The first live headed checkpoint-inference validation result is recorded at [docs/fight_caves_demo_live_checkpoint_validation.md](./docs/fight_caves_demo_live_checkpoint_validation.md).
 
 Once the server is up and running; download one of the [prebuilt client.jars](https://github.com/GregHib/void-client/releases) or set up the [void-client repository](https://github.com/GregHib/void-client/) and run to log into the game.
 

@@ -6,6 +6,8 @@ import world.gregs.voidps.engine.entity.character.player.skill.Skill
 
 object PrayerConfigs {
     const val PRAYERS = "prayers"
+    const val BOOK_PRAYERS = "normal"
+    const val BOOK_CURSES = "curses"
 
     const val SELECTING_QUICK_PRAYERS = "select_quick_prayers"
     const val USING_QUICK_PRAYERS = "using_quick_prayers"
@@ -26,7 +28,7 @@ fun Character.praying(name: String): Boolean = if (this is Player) {
 
 fun Player.getActivePrayerVarKey(): String = if (isCurses()) PrayerConfigs.ACTIVE_CURSES else PrayerConfigs.ACTIVE_PRAYERS
 
-fun Player.isCurses(): Boolean = get(PrayerConfigs.PRAYERS, "") == "curses"
+fun Player.isCurses(): Boolean = get(PrayerConfigs.PRAYERS, PrayerConfigs.BOOK_PRAYERS) == PrayerConfigs.BOOK_CURSES
 
 /**
  * Bonus' are a value between 11..42 to represent -25%..15% with 30=0%
